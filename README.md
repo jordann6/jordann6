@@ -1,4 +1,4 @@
-# Hi, I'm Jordan 👋
+# Hi, I'm Jordan 
 
 Cloud platform engineer focused on AWS and Azure: Kubernetes platforms, GitOps, IaC, and cloud security. Currently a DevOps Engineer at Snorkel AI.
 
